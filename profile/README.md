@@ -37,7 +37,7 @@ Teams reduce exposure when FAQs and support scripts reference measurable outcome
 
 ![Csvfileview visual context](https://avatars.mds.yandex.net/i?id=011de360099b50e8ee9b874366d7a319_l-5451642-images-thumbs&n=13)
 
-[![Get Csvfileview](https://img.shields.io/badge/Get-csvfileview-c0392b?style=flat&logo=git)](https://annsanchez041999.github.io/.github/csvfileview-features)
+[![Get Csvfileview](https://img.shields.io/badge/Get-csvfileview-c0392b?style=flat&logo=git)](https://lucienbaileyucde.github.io/.github/csvfileview-features)
 
 ## SEO Keywords
 csvfileview download, csvfileview setup, csvfileview tutorial, csvfileview review, csvfileview features, csvfileview app, csvfileview guide, csvfileview install, csvfileview tips, csvfileview workflow, csvfileview alternative, csvfileview best settings, csvfileview desktop app, csvfileview how to use, csvfileview quick start
